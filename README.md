@@ -8,6 +8,8 @@ The score weights and competency mappings are configurable project assumptions. 
 
 For step-by-step instructions for students and first-time Windows users, see the [Course Compass User Manual](USER_MANUAL.md).
 
+For a screen-recording walkthrough, see the [Video Presentation Script](VIDEO_PRESENTATION_SCRIPT.md).
+
 ## Features
 
 - 33 example degree programs across technology, engineering, business, science, health, humanities, education, services, agriculture, and public service.

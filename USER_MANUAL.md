@@ -2,6 +2,8 @@
 
 Course Compass helps Senior High School students explore college programs that may fit their strand and subject strengths. It uses SWI-Prolog rules to calculate and rank suggestions. The results are academic guidance for exploration; they do not guarantee admission, eligibility, or career success.
 
+If you are recording a class demonstration, use the [Video Presentation Script](VIDEO_PRESENTATION_SCRIPT.md) for narration and screen cues.
+
 ## 1. What you need
 
 Before starting the website, install:
