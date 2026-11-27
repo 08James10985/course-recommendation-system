@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fbfa">
+  <title>{% block title %}Course Compass{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css', v='3') }}">
+  <script>
+    (() => {
+      let saved = null;
+      try { saved = localStorage.getItem('courseCompassTheme'); } catch (_) {}
+      const preferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = saved || preferred;
+    })();
+  </script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="topbar"><a class="brand" href="/" aria-label="Course Compass home"><span class="brand-mark"><i data-lucide="compass"></i></span><span>course<span class="brand-light">compass</span></span></a>
+    <nav aria-label="Main navigation"><a href="/#how">How it works</a><a href="/about">About</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><i data-lucide="moon"></i><span class="theme-glyph" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button><a class="nav-cta" href="/assessment">Find my course <i data-lucide="arrow-up-right"></i></a></nav>
+  </header>
+  <main id="main-content">{% block content %}{% endblock %}</main>
+  <footer class="footer"><a class="brand" href="/"><span class="brand-mark"><i data-lucide="compass"></i></span><span>course<span class="brand-light">compass</span></span></a><span>Academic guidance powered by Prolog logic.</span><span>© 2026 Course Compass</span></footer>
+  <script>if(window.lucide) lucide.createIcons();</script>
+  <script src="{{ url_for('static', filename='js/theme.js', v='2') }}"></script>
+  {% block scripts %}{% endblock %}
+</body></html>
