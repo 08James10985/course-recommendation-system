@@ -10,6 +10,8 @@ For step-by-step instructions for students and first-time Windows users, see the
 
 For a screen-recording walkthrough, see the [Video Presentation Script](VIDEO_PRESENTATION_SCRIPT.md).
 
+For another team member setting up the public GitHub copy on a Windows laptop, see the [Groupmate Setup Guide](GROUPMATE_SETUP_GUIDE.md).
+
 ## Features
 
 - 33 example degree programs across technology, engineering, business, science, health, humanities, education, services, agriculture, and public service.

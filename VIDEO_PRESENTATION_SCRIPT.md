@@ -4,6 +4,8 @@
 **Format:** screen recording with narration  
 **Tip:** Replace `[Name]` with your name, or introduce your group. The narration is written so you can read it aloud; the notes in brackets are actions for the recording and are not spoken.
 
+If someone else will record the video, they can prepare the app using [GROUPMATE_SETUP_GUIDE.md](GROUPMATE_SETUP_GUIDE.md).
+
 ## Before you record
 
 - Start the app from the project folder with `python app.py` and open `http://127.0.0.1:5000`.
